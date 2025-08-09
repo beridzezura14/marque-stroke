@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:wght@100..900&family=Kumbh+Sans:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Young+Serif&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+}
+body{
+    background: linear-gradient(120deg, rgb(42, 42, 112), #a43737);
+    background-size: cover;
+    background-position: center;
+    height: 100dvh;
+}
+
+.ranning-paragraph{
+    margin-top: 8rem;
+    padding: 2.1rem 0;
+    position: relative;
+    z-index: 1111;
+    overflow: hidden;
+    height: 11.5rem;
+}
+.marquee{
+    background-color: #a43737;
+}
+.marquee, .marquee2 {
+    width: 110%;
+    white-space: nowrap;
+    transform: rotate(3.5deg);
+}
+.marquee2{
+    position: relative;
+    top: 2rem;
+    left: 0;
+    transform: rotate(-10.5deg);
+}
+.marquee-content, .marquee-content2 {
+    font-weight: 700;
+    font-size: 30px;
+    color: white;
+    display: inline-block;
+    animation: marquee 15s linear infinite;
+    text-transform: uppercase;
+}
+
+.marquee-content {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-width: 1px;
+    transition: .5s;
+    padding: 0.2rem 0;
+    font-size: 30px;
+}
+
+.marquee-content:hover {
+    -webkit-text-fill-color: white;
+    -webkit-text-stroke-width: 1px black;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.marquee-content2{
+    font-size: 15px;
+    color: #dfdfdf;
+    animation: marqueeTwo 5s linear infinite;
+}
+.web-borders{
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 22px;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-10%);
+    }
+}
+@keyframes marqueeTwo {
+    0% {
+        transform: translateX(-10%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
